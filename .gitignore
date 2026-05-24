@@ -1,3 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Trained models (binary, too large for git)
+*.joblib
+*.pth
+*.pt
+*.pkl
+*.h5
+*.onnx
+
+# Datasets (downloaded at runtime)
+*.zip
+*.csv
+*.tsv
+*.json
+!package.json
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
